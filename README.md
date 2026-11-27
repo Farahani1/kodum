@@ -81,6 +81,12 @@ notebook is a separate translation workflow.
 
 ## Colab
 
+Try the released model in the [interactive Colab demo](https://colab.research.google.com/github/Farahani1/kodum/blob/codex/kodoom-colab-demo/notebooks/demo.ipynb).
+It includes Persian and English inputs, expected answers, actual model outputs
+and an editable request. Accept access on the [Hugging Face model page](https://huggingface.co/Farahani/kodoom)
+and sign in with your own read token when prompted. CPU works; a T4 is optional.
+The demo is separate from the training and historical notebooks below.
+
 The existing [`notebooks/colab.ipynb`](notebooks/colab.ipynb) mixes historical trials
 with current work; run setup and only the cells for your active stage, not Run all.
 The Colab free-text gate and Kaggle TPU draft campaign remain historical recipes.
